@@ -1,99 +1,96 @@
 #EXTM3U
-KBS1,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
-KBS2,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
-SBS,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
-MBC,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
-연합뉴스,https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjUyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=NajpWCk01YJ5J34HB1XfLuXkRfbPar1Mxp3XKR9fVNRnuElDxJhQcYYr9FDQYFNMztSnbwv2KEK~mB9lc67K3q5SQtEamy6tzGqaaGxlROKUAdd0QPaFW0rSMF5UOmemsbYaWwAfMeUa4AXlIYICwgh936GIUbjLae5L3ljuQenW1aGTW67w5jys1L7m0o4LGdm2zkJxic~SNyuZIpsO2J~xxtuniPzjJz9j7ZGZ2flAZgnXAiJPkeBbPgJ4t3Jt8HBRU311KMSIeRJ6Hb8kGfioCb6N4uVtk0hB~IF1B0SC-5pSysLTxiJZFb9MfrS9LjMzSoN-v4XvaNep4XBZLg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-TV조선,https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8e33fa3153d7865047a0cd4/019dd8d81815153d7865157cdbfbd4/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTU4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=E9L~4GcfkUHDS9mjmgWY2j6~XqbtQAWn5e2We9RwWrTldYdodX8Oo-PVfYd19tA0M7E-dIrZuG-89rH7pBLl2rsp9AbUTLov038oKkyYQeu5pNR2Spp~-P1L9zPIUELp5eZKAdH8BRCtRgpL~THlkoa~d500n14vv2q7NNWBr8ayq4xtXnqCb5qhaZp0V64CZfrOi-cnIO6o0ChmhEdiou4lBKLYInaSb40-2JiQpd4ZzyRREfXTcScoU2H9YNF4mX7SMWcfwZ8REz~131RB1kVPY-CP4ZgCsG79mMwleS4DwhE9QGahpmH-xwhAPPeWZRIEPK9pyd1IU3F8I-ehPw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-TV조선2,https://tving-live-o2-skcdn.tving.com/o2/v1/019db8e5ba6c153d7865047a0cd7/019dd8e67247153d7865157cdbfbdc/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTcwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=iT6E7XyctF~70xiCfA-UeUX6kuvw3WsqRnj-5s3uyu3w9zj-kD-io74aFpa43uFdCKinzq89I6Kvkl2pGUmT~BGeMt8kAN-Q3V4NRwnn-MBh8hADr5n7PubwskalO5IY6DS2wrCUOMI~YxtEcx7vSmvbyIYbZK6wV8u6Q0eNOQU9ZFcKmU7iIWqiT7ucHjssfd9iiHGC60O5UvbjzZXITyLe9fgTlhFpS~jNuTXLQmmNesRigBBgCgrjSltBC1kejnBP9r81zLtG8CoMeF-sN4r3Iii4Q~UevIOQd02afKdp7M5EsUGOQ3im~MjF9jmcHiZ2fiTE0GlUlyIiyZvt7Q__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-JTBC,https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwMTcsInBhdGgiOiIvbzIifQ.uIKCsQXg4Rjq1ey_st5sGTJvQQqkajvtr7EFeRWtKUU
-YTN,https://tving-live-o2-ktcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDY0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=WEVjqM81MnMvARpRbepPJCX9SA~b3f8n4Utf2V73DjUwBth4gSFmkVmSgIP6eQXPt6wf~jQTPclUuPcBFmwmBMX4g~lElxceuNtrXu98qQtXi509Zblce5WnlBlaVtQeEotNPcA8rNbfghvdizIp7II~VIJwCACkB8-oLZcsHiZ3cgC9KKHl6~cn5CYytbj8cDYqDIHC0RIlrKiRokKdbw5h5J3K1OsH3ij5O4mEluibyJTQm7Zv7jsoG6wDzgyiNfhOt3tIn~-4VflxmSxUNDIiX70COHEF3sBBSDHQg-tEEVyB5KI3YcQboPxKKnUap931qF4EWQ0i~A~bZBM0oA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-TVN,https://tving-live-o2-skcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=LzDKbU2aaqP-lIGW7a5QHBWquB~K8e3hOClmakRG9DVE4ryAw9iiwsnxwjrqCUvAya242HhFRgrbrc9z88CBqnJNZe5qjkCWrCtMXiOZFd60gj3em0Lo33Hxzqr1XDy5vdjIjfbMzp7yLf~fcWt-kd1a1Gx4WL0yezM9g2qgZxA12jUbr-kqYLyXRuiwyvt04sKLml3dROsVUnySlBv7fO2P8uYMhNu5p25JMr6jElPRKCV3n2tGSfR4WNvv4ERcTs9IWvkggO5awNode-Ybbsm08MuBsrI2U6F-wpGEoSDg-rmPt1Md-IBQ6FLM5I4BAsmBRoMca7P~m~F~If6LBA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-MBN,https://tving-live-o2-ktcdn.tving.com/o2/v1/019d8a6c2db1153d786553381d0f4/019dd8e5a2ec1eb80e7925af014fc1/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTkzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TFKc8hbm6ksgMV0Niq257jkA5tuOtqf7Hr8~HI0Et9kFPEHmoJWMFKJuuPCRa4ZfZZ~UgDiv6WDTZ5oyHE5JTGq8cQW5TErchjTajtcIQc9nGmP3ICHC14mMQfxJ4OuXUrhNCP5~z84eeZKJMoWlxPQmkdugkBnGgU1dd29owAV5MYs10vg5CxxKNVoKddF2THSal-wiePaeUvJr08JsybdVQ282rSKk1p1kEuKGWUJrmFuiDUMCx6ptugPs0Zk9PCuTNmpX6tYiulLU8K875Dr6bLOsJhhTXLAkA1-rehjG8y5wZ18nrcj5zXAamcrV4~l6VNxW8ZNCAgi7Ktqj1g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-채널A,https://tving-live-o2-ktcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/bc99ddb1a1182d8c12f4f4f7018d4fe5/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/dmMxX3N0cmVhbTMubTN1OA==/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=KCL~x7YoByil4KmAOcnEj3w5~qXsdMfyOAO-885isq0E1fkHz2WJAcCUnlh~vbE8N~JX0ps2rGijrb88bpl9d-teSCftC~kuiKIdQTL~zXIKTsHnCpqYju~P6j2kQRQ44JiqHgLpvJMwjT8lkDBjrrSYUGThEnF12y6tbggJYFsbONAt~uHYljBEchKYtkgbCzFtJ6mUIAngc1EbqK9AkE3iEneBIfAR9lht7CqT2M5gudeOkduxRvSEeiwpM5bn4xQJt7RLl1RIFarNptf4nKJ0~9p0GQS-v7bQrWWBPnRfIG~PzCKCduw0WTkoYV7GemwEydhrsk8RrjcMo6XFng__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-EBS,https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8dcc9101eb80e7925af014fba/019dd8dd4784153d7865157cdbfbd5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyNzYsInBhdGgiOiIvbzIifQ.iYWCJAly38m3YmRrIGIqGsnwYAjWdCaJRuSCCxhG-7s
+SBS,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/SBS-kako/index.m3u8
+연합뉴스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/yna/index.m3u8
+TV조선,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvchosun/index.m3u8
+TV조선2,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvchosun2/index.m3u8
+JTBC,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc/index.m3u8
+YTN,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytn/index.m3u8
+TVN,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvn/index.m3u8
+MBN,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/mbn/index.m3u8
+채널A,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/channela/index.m3u8
+EBS,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ebs/index.m3u8
 KBSWorld,http://koreatv.dothome.co.kr/kbsworld.php
 KBSStory,http://koreatv.dothome.co.kr/kbsstory.php
 KBSLife,http://koreatv.dothome.co.kr/kbslife.php
 KBS뉴스,http://koreatv.dothome.co.kr/kbsnews.php
 KBSKids,http://koreatv.dothome.co.kr/kbskids.php
-KBS뉴스24,https://tving-live-o2-xcdn.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzE0NTksInBhdGgiOiIvbzIifQ.ZDd6xhvOBruYNKzyDj25hRXLGw4cYmOzyZZj_J39ZGk
-SBS 뉴스,https://tving-live-o2-xcdn.tving.com/o2/v1/019b974ed45e153d78651307e41e33/019b97555b3a153d78651307e41e38/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwMDUsInBhdGgiOiIvbzIifQ.6ENC92fk3YFn-tyf_dky8s4UN1uitwCxSpLUzSwGav8
-JTBC2,https://tving-live-o2-ktcdn.tving.com/o2/v1/019d6c233d781eb80e796d9bd9cb7/019dd8d54768153d7865157cdbfbd3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDI5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=hhDsHHOfgpSigU4OGqBG9Ag~6TCsRhntZ3J8LHA8A6~Q5MXwjOKomEUmHhB4ZmCpY5Qus0B1gHcILLKV5UmM8b2XU0TuLPdLAfVvhAeIdoq4v73I4Sc3hyZutjEOvvmSBIQa0ktBfOl5qNMBQkZizgaUc4P65QPXbHUbtz85YkqLDtVCQIrsfTezc8K3ZmrBS0cQgd~9FwducblwaoIPhZgjnYoPFrLGKmrNPEB2C9KRhMUYvVIA5qi66wIf1xxMhQ8XFXYcDNE4lxoE14vUeabH~XXzqUX6eRu5Vxlsh8uBQByVUREO5GZXAbmiyhsMqUqsya8Rl6orqiIDEJmfQw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-JTBC4,https://tving-live-o2-skcdn.tving.com/o2/v1/019dd2ee3a6f1eb80e7925af014fb7/019dd8e4b0c6153d7865157cdbfbdb/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=BOq9bNuHwDkjNgMSsB1zE1zeaMCzAksPn1fnLZ-z-SclkK2B~pZdeFCtuz8HND~KXiJ42myNCjtbhQkjmdXpRyOp17T47jq4z2bgUprvJmkTNstZAtbKTiCZLQVjVIKgD6XNkUasTj6rW3dJ~vlC8B9mn60xjtA3il9-ZQvNu~Y8Q-uXqqP-JTwCXflmP6pRs~ocS29WFviY4Y~bQO9iwgvKXBiBJdrImvU8tAu9c2MgWZkeJIdlBJaFsCqPidxuBTvCbHm1Q-KUDr4EnG28cP4fAbsiZQ1i9Kq6ut7uNNVvKb3QwRWsIo1ozBGLcp1fa-ZrcD6-dqOvnVfSpYCq4g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-JTBC 뉴스,https://tving-live-o2-xcdn.tving.com/o2/v1/019bf8af365e153d78652a264b9f3f/019bf8afd0fe153d78652a264b9f42/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEwNTIsInBhdGgiOiIvbzIifQ.Sl-3VnYuGxIWYlY-oK2LFn8xahiIGbKJQ4l1EItIQ7I
-YTN2,https://tving-live-o2-ktcdn.tving.com/o2/v1/0198ee7226d21eb80e7929b1a2cc44/0198ef058f1b1eb80e7929b1a2cc4a/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDc2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=dzCEQTP8PQADFzP27L~ReIYdf~1U9MMiuXS-WXnV8-fZcTMaCeh0tHUV9tX6pgcyMn-cJ8r6NUCVI9daxHlqup6oNY7LsuqjPU4rps9gwcLAI~l6h9NK1tRnnmTt3lz5iOyavMseGI7jJ7oti-BYAfWs~ivvYzfcSuAyN7KVM4Z1~S00khh-RnpBymF3dEsRuAfgk~bQxiCBFb5dTKp0AKdXBeIky10r0Qn3MeTrdl~I6B7ry7PSps-zNN5~tAsMGN1daf8YsoWbdbBK17Z2jhd2462rWH65G99jYZQf3K2~cDVmGZY1pujT7n63-xWJaReCVOhL1szoW1LXSe-03g__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-YTN사이언스,https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8e7befe153d7865157cdbfbdd/019dd8e85ec7153d7865157cdbfbe0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMDg3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=DczI4KqCWemSRtmJcJHGB4R8aBm~zhTvMK-CCP212-4WkRJIYYqYqVZimru0t43oVMcsmlCw0Dx35WuYIKZWk4d2kvtor-m9f6ig1wcwZjZ4OV5uGzkxyxMFX7S92ZMT~MksydFc4eM~5SlyrwCawmdYih7o0q3sXkqguGVvXQghCL1TtJpvug5GFaxKIKyglpdWEIKNfh5Op3L3yBcLyvZ2hBKJv9PgwQLeUyjahI~IYbAm2Yazi50O6BE7-lPgYlthYiO~OPpFuaSP2FXBvI6dZ5MEwdCpA~sglDXYYWE6LczqSKKYaHKj4qi7zJdl0DiFMDd2AOhh2ImoSwC1QQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-TVN드라마,https://tving-live-o2-ktcdn.tving.com/o2/v1/019d663b5fa81eb80e796d9bd9ca6/019d6643c8aa153d786553381d0d3/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMTM0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ZgIe1tlg71tX42lKxY6~dA7foeioJapunZH-I1KnPc~7uqROxtNkx7-kUxt75bOPMl1zYdV7R1WFwH2oL4BzCkJjb5wWOKLunnZ7hjNAGQFzgZmYK2hWd2Gp8ivzq~tigGxBYGjLi7J3D6s-lB7RXROt3YXTp1aeQIdGWz9zVHlqeqFMMJWxyQpN78h1~s4BaNiKg6cPN37oDw3yIsXmrsdJnX6nINro6jVg-F7voc3pGzMS53v0M7RnHpi3aYIVc8i2f88rLmyN2PCiZfMUuSlH7Weom-KSL-EApTe9RKxPx3-RxIPKegJ0pevdcq0qGVO4OzRw7z4jqcDcFFOwGQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-TVN쇼,https://tving-live-o2-xcdn.tving.com/o2/v1/019d663468df153d786553381d0cf/019d663eb5471eb80e796d9bd9cac/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzExMTEsInBhdGgiOiIvbzIifQ.mfJN9Tgwfh1b9CrIt3aYljwFjG4ulotwiJRPTYu_Zb0
-TVN스토리,https://tving-live-o2-xcdn.tving.com/o2/v1/019d6bc0c1ac153d786553381d0e9/019d6bc4668b153d786553381d0ec/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzExMjMsInBhdGgiOiIvbzIifQ.Iae7ZqpYTodDC33Gsdv9BBiUSLs7cmklcq17lDZAYdo
-MBN플러스,https://tving-live-o2-ktcdn.tving.com/o2/v1/019db8dc792a1eb80e7942932b5c1/019dd8e25eab153d7865157cdbfbda/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjA1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=k4xLDLkKkfoe20D~kmpuQ-KHzkIy1liE1G3HsTBKVtXo~3wGvumxxk7C5zWWJ7Kk-ZFaQ4sqw6thYBtTiE4~ilMKs4qZTJ0NMGw8gzcmWJUvkny5sYg63F0LS-4hOQ0IuJXd5unNMR-QO-3NVyG01kTDKRnRQJKPmuo3dkPovW-w1OcSs4goEtZyOF~tsAVjlgQILGkjk9gHUGfaWnVP8CbQkwgURB3ncUGstS5EuVx93oOvYYEvbRI--f0rMvTpiXzPUnuBaYUPTCit0E8V-flbt14eKpWnAr~h0ZlRHlcFrf4seHb6vT6Wj2RFE13PFaCZF2qkfxfSfk5xJfvKkQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-MBN뉴스,https://tving-live-o2-xcdn.tving.com/o2/v1/019b8ccb7875153d78653848a01248/019b8cebaab8153d78653848a0124b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyMTcsInBhdGgiOiIvbzIifQ.FyzB-HnnMv3eTM9a_jyaFvKx3yfYWU30ATgqfjjbkh0
-MNET,https://tving-live-o2-xcdn.tving.com/o2/v1/019d66afd810153d786553381d0e3/019d719c3005153d786553381d0f0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyNjQsInBhdGgiOiIvbzIifQ.D2eOo3xjzAegMlht-cxNxfr_J5cESYS5ntQ7Oz7LWBU
-채널A Plus,https://tving-live-o2-ktcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/b587652b3f82d2830e68bded183edaa8/o2/v1/019ed904d9651eb80e79cd7979dc5/019ed90583cd153d78653cb4bf7bdd/dmMxX3N0cmVhbTMubTN1OA==/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxMjQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Td10zxHUKKvAx3Cd5RVLtOZYE~Mr4~QQ2VzAD0QT6xke-p~mi9MiDUn6xE2xxnPy3GwgY5QABNLDEtb4l1UkTj28g-w8dceT2FgfH4pZrlbJe9oS~XmbTzdjrd1MV1-~7ZIuoETrI-2tdwjdOGXIxN2PdnIzTPQu56TpPjWD1noy8yC0etSaL3l6Y7GBdKX3dG3dhSHSsSRo0u5Og1PFvJ85GMyfxTp7pRD-hrvkHNwOJp--JYU9EpdKk-im-y3KFCzadPjF5mGfcCX3F5Z7x58lt4PGg0gdasq774ha4W7Kz-iiUR7~DXRKF5ONMCSu1IGtBIYNUn9TyREt9GylDw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-애니맥스,https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8e9cdf51eb80e7925af014fc2/019dd8ea6ac81eb80e7925af014fc5/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEzOTQsInBhdGgiOiIvbzIifQ.EZ1HbwdMfBpg1LoBSHQRJPErvC2PY6Id6qXdtr-2hwY
-애니플러스,https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8e090841eb80e7925af014fbd/019dd8e1306f1eb80e7925af014fc0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxNDE3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=f6Qg8EZk38ZfCtgbnNxJmpvHCrZ0IcwAcK2jmlBye1sC4G5VhbKMiem8mKoT09gnvqxj4neNRCGpgLpl-sJG14rwFWaBYKIk1-VXltLCSXgsvh0v2SzEGYvFw8iyqTy5N5a2yD1Q8V0jm7Hyvy1hBGf-ylZaxCJfZA4AKYxnlfF5TU5V02CY05Z7RTXOnZ~ShCcm0NUNlzqSD3uTJORny4pmRKham7xlpEH9CjmSAhd-NYidfLheUDgPUnIMsQIW7mFulTLyJcZt4-hHYPSO25decIaa8C-1TsUTedBb2sZBysWHQh6N2XDg-3j94r45A3J0FZ2IgRsMbkoS2WMp5A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-ANIBOX,https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8ef15b31eb80e7925af014fca/019dd8ef8adc1eb80e7925af014fcd/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4OTMxNDA2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=PCVw-7pL-RFQWxQil5PJhXB3K4bPFCRNJdhEgGyX9V3rxZa~gI8OcgBkYV609SBHamNPJ-FTDTwoLscKZE5-eDNkPEQt5yCxx-eCKUhzctdYeh~DA~-nxc3oVPsrG3m-5VYgtNRCBdARu8qR6M-SA7a26u3QpnngmcReMIcbev4wnY~2-161FUJPyJr5nActQmMyvyM9AFUzLVkfvgMEIYymwUiKhLz3Osh5wShz~~bJmrRLmJEc24wnHOdtao17jC9MXsbO90oP5H-twLWY5dsH9tQdLL8nT-GnI1QQbnwj0VX1YbWdfkEkq5wmU44CT8yONULxob-lGL0DWsC~pA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-국회방송,https://tving-live-o2-xcdn.tving.com/o2/v1/019dd8ed46d61eb80e7925af014fc7/019dd8edc8e7153d7865157cdbfbe1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyOTksInBhdGgiOiIvbzIifQ.__RkKVaqxTY5P7XCs-KIluUoySa2XX4KEVjfi8SZBhY
-중화TV,https://tving-live-o2-xcdn.tving.com/o2/v1/019ed3e5e210153d78653cb4bf7bd9/019ed3e6c4931eb80e79cd7979dc1/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzEyODgsInBhdGgiOiIvbzIifQ.TbzgmAb9JiStBR4xRwEFkeCYScODC0BwbcbKdJdZbW4
-히스토리,https://tving-live-o2-ktcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/b255591721811275442f5edfe34e18d8/o2/v1/01a25426ad5a150b4817188cc4c442/01a2542f0886153d78651306b75dee/NkIxNzk4MTI1MzY4QzA2MjkxREMtcDA3MjBwXzIwMDBrLm0zdTg=/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4ODk2MDYwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=SaCkOriepiGad8453Q5-Ht5iEvkVBX3svlNajcRoV0UoFDUK7JNDyWKwverWESEyeYte-4ClvpR47ktpM3CSljOA33N~syz8ogFGumq8tc2oR1ll~VsJIjiCxe~GNOUjYKWzKTKyYPQ~reQLqAhbBibT9FMsL~-GSjtvUDCsq~xIRC-nQuYuE6cgbw9a3sEDep17AFnMF7jIVkQhw2YN-4WjnvYlrJYuNOV4N05w0JcoBuzmk-8jsWLcjzxwRL0hQY1Xvvi-EyaqLx6XhaMUtPZM5giwDyNPnmBJh7OL2GTemK0mh9tXYnOaoM7ld45-fqJNsmiof8jsywbrA-zodA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
-LIFETIME,https://tving-live-o2-xcdn.tving.com/o2/v1/019d668fbfde153d786553381d0db/019d669072be153d786553381d0de/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg5MzE0NTYsInBhdGgiOiIvbzIifQ.SYkRL_rt0z_jU5HSe-QOhHq3UDghq4R1og1m-sCT85s
+KBS뉴스24,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/kbsnews24/index.m3u8
+SBS 뉴스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/sbsnews/index.m3u8
+JTBC2,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc2/index.m3u8
+JTBC4,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbc4/index.m3u8
+JTBC 뉴스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/jtbcnews/index.m3u8
+YTN2,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytn2/index.m3u8
+YTN사이언스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/ytnscience/index.m3u8
+TVN드라마,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvndrama/index.m3u8
+TVN쇼,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvnshow/index.m3u8
+TVN스토리,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/tvnstory/index.m3u8
+MBN플러스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/mbnplus/index.m3u8
+MBN뉴스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/mbnnews/index.m3u8
+MNET,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/mnet/index.m3u8
+채널A Plus,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/channelaplus/index.m3u8
+애니맥스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/animax/index.m3u8
+애니플러스,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/aniplus/index.m3u8
+ANIBOX,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/anibox/index.m3u8
+국회방송,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/natv/index.m3u8
+중화TV,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/zhonghuatv/index.m3u8
+히스토리,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/history/index.m3u8
+LIFETIME,https://74.211.97.119/6d4d085da5847fee63f5877e77c04c94/live/fixed/lifetime/index.m3u8
 맛있는 녀석들,https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_235_DCEF4BAE.m3u8
 나는 자연인이다,https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_262_03C4258B.m3u8
 도시어부,https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_261_3638405F.m3u8
 백반기행,https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_269_96C359FF.m3u8
-KBS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
-KBS2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
-SBS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
-MBC-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
-JTBC-테스트,http://218.98.50.141:8088/live/JTBC.m3u8
-TV조선-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=tvchosun
-MBN-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbn
-TVN-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=tvn
-채널A-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=channela
-YTN-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ytn
-OCN-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ocn
-EBS1-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ebs1
-KBS N 스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs_n_sports
-MBC스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_sports
-MBC ON-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_on
-SBS스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_sports
-SBS골프-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_golf
-J 골프-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=j_golf
-SPOTV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv
-SPOTV 2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv2
-ENA-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ena
-iHQ-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ihq
-TVN Sports-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_sports
-스카이스포츠-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sky_sports
-tvN Show-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_show
-OCN Movies 2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies2
-OCN Movies-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies
-중화 TV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=chunghwa_tv
-낚시 TV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=fishing_tv
-Channel E-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=channel_e
-바둑TV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=baduk_tv
-빌리어즈TV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=billiards_tv
-현대홈쇼핑-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=hyundai_homeshopping
-Spotv Golf And Health-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_golf_health
-가톨릭 평화방송-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=catholic_peace_tv
-불교방송-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=buddhist_tv
-JTBC 3-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=jtbc3
-EBS 2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=ebs2
-뽀요 TV-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=pororo_tv
-투니버스-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=tooniverse
-CNN-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=cnn
-BBC-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=bbc
-브레인티비-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=brain_tv
-Nat Geo Wild-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=nat_geo_wild
-HISTORY-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=history
-iNET-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=inet
-어린이티비-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=kids_tv
-NHK World-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=nhk_world
-SPOTV Prime-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime
-SPOTV Prime 2-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime2
-SPOTV Prime 1-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime1
-SBS PLUS-테스트,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_plus
+KBS-테스트,https://199.168.143.75:18141/live/kbs1.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+KBS2-테스트,https://199.168.143.75:18141/live/kbs2.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SBS-테스트,https://199.168.143.75:18141/live/sbs.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+MBC-테스트,https://199.168.143.75:18141/live/mbc.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+JTBC-테스트,https://199.168.143.75:18141/live/jtbc.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+TV조선-테스트,https://199.168.143.75:18141/live/tvchosun.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+MBN-테스트,https://199.168.143.75:18141/live/mbn.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+TVN-테스트,https://199.168.143.75:18141/live/tvn.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+채널A-테스트,https://199.168.143.75:18141/live/channela.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+YTN-테스트,https://199.168.143.75:18141/live/ytn.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+OCN-테스트,https://199.168.143.75:18141/live/ocn.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+EBS1-테스트,https://199.168.143.75:18141/live/ebs1.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+KBS N 스포츠-테스트,https://199.168.143.75:18141/live/kbs_n_sports.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+MBC스포츠-테스트,https://199.168.143.75:18141/live/mbc_sports.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+MBC ON-테스트,https://199.168.143.75:18141/live/mbc_on.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SBS스포츠-테스트,https://199.168.143.75:18141/live/sbs_sports.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SBS골프-테스트,https://199.168.143.75:18141/live/sbs_golf.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+J 골프-테스트,https://199.168.143.75:18141/live/j_golf.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SPOTV-테스트,https://199.168.143.75:18141/live/spotv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SPOTV 2-테스트,https://199.168.143.75:18141/live/spotv2.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+ENA-테스트,https://199.168.143.75:18141/live/ena.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+iHQ-테스트,https://199.168.143.75:18141/live/ihq.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+TVN Sports-테스트,https://199.168.143.75:18141/live/tvn_sports.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+스카이스포츠-테스트,https://199.168.143.75:18141/live/sky_sports.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+tvN Show-테스트,https://199.168.143.75:18141/live/tvn_show.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+OCN Movies 2-테스트,https://199.168.143.75:18141/live/ocn_movies2.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+OCN Movies-테스트,https://199.168.143.75:18141/live/ocn_movies.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+중화 TV-테스트,https://199.168.143.75:18141/live/chunghwa_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+낚시 TV-테스트,https://199.168.143.75:18141/live/fishing_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+Channel E-테스트,https://199.168.143.75:18141/live/channel_e.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+바둑TV-테스트,https://199.168.143.75:18141/live/baduk_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+빌리어즈TV-테스트,https://199.168.143.75:18141/live/billiards_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+현대홈쇼핑-테스트,https://199.168.143.75:18141/live/hyundai_homeshopping.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+Spotv Golf And Health-테스트,https://199.168.143.75:18141/live/spotv_golf_health.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+가톨릭 평화방송-테스트,https://199.168.143.75:18141/live/catholic_peace_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+불교방송-테스트,https://199.168.143.75:18141/live/buddhist_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+JTBC 3-테스트,https://199.168.143.75:18141/live/jtbc3.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+EBS 2-테스트,https://199.168.143.75:18141/live/ebs2.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+뽀요 TV-테스트,https://199.168.143.75:18141/live/pororo_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+투니버스-테스트,https://199.168.143.75:18141/live/tooniverse.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+CNN-테스트,https://199.168.143.75:18141/live/cnn.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+BBC-테스트,https://199.168.143.75:18141/live/bbc.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+브레인티비-테스트,https://199.168.143.75:18141/live/brain_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+Nat Geo Wild-테스트,https://199.168.143.75:18141/live/nat_geo_wild.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+HISTORY-테스트,https://199.168.143.75:18141/live/history.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+iNET-테스트,https://199.168.143.75:18141/live/inet.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+어린이티비-테스트,https://199.168.143.75:18141/live/kids_tv.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+NHK World-테스트,https://199.168.143.75:18141/live/nhk_world.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SPOTV Prime-테스트,https://199.168.143.75:18141/live/spotv_prime.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SPOTV Prime 2-테스트,https://199.168.143.75:18141/live/spotv_prime2.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SPOTV Prime 1-테스트,https://199.168.143.75:18141/live/spotv_prime1.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+SBS PLUS-테스트,https://199.168.143.75:18141/live/sbs_plus.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
 延边卫视频道,https://srs.iyb983.cn/video/CYS/index.m3u8
 YBTV-1 朝鲜语综合频道,https://srs.iyb983.cn/video/ybtv1/index.m3u8
 YBTV-2 汉语综合频道,https://srs.iyb983.cn/video/ybtv2/index.m3u8
